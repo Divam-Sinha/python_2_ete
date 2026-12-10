@@ -10,7 +10,7 @@ st.set_page_config(
     layout="wide"
 )
 
-DATASET_PATH = "C:/Users/Acer/Downloads/StudentPerformanceFactors.csv"
+DATASET_PATH = "dataset/StudentPerformanceFactors.csv"
 DB_PATH = "student_performance.db"
 
 
