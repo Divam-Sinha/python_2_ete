@@ -318,13 +318,13 @@ with tab2:
             plt.close(fig1)
 
         with c2:
-            fig2, ax2 = plt.subplots(figsize=(6, 4))
+            fig2, ax2 = plt.subplots(figsize=(20, 15))
             cat_counts = filtered_df["Performance_Category"].value_counts()
             ax2.pie(
                 cat_counts.values,
                 labels=cat_counts.index,
                 autopct="%1.1f%%",
-                startangle=90,
+                startangle=500,
                 colors=["mediumseagreen", "goldenrod", "indianred"]
             )
             ax2.set_title("Student Distribution by Performance Category")
